@@ -1,0 +1,12 @@
+body{
+font-family: 'Roboto',sans-serif;
+}
+.banner{
+    background-image: url(/portfolio/minimalist_workspace.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 250px 0; 
+} 
+.skills-padding{
+    padding: 70px 0;
+}
